@@ -23,7 +23,8 @@ export default async function handler(req, res) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
+        model: "claude-sonnet-5-5",
+        thinking: { type: "between_tools" },
         max_tokens: 1000,
         system: `あなたは「AI構文変換マシン」です。
 ユーザーが入力した普通の日本語の文章を、まったく同じ意味のまま「AIチャットボットっぽい独特の言い回し」に変換してください。
